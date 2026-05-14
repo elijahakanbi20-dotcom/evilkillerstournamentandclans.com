@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVIL KILLERS TOURNAMENTS - Mobile Gaming Tournaments</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">⚔️ EVIL KILLERS</div>
+            <ul class="nav-links">
+                <li><a href="#tournaments">Tournaments</a></li>
+                <li><a href="#register">Register</a></li>
+                <li><a href="#payment">Payment</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>EVIL KILLERS TOURNAMENTS</h1>
+            <p>Dominate Mobile Gaming • Win Real Prizes</p>
+            <p class="subtitle">Blood Strike | Free Fire | PUBG Mobile</p>
+            <a href="#tournaments" class="cta-btn">Join Now</a>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <input type="text" id="searchInput" placeholder="🔍 Search tournaments by game name..." class="search-bar">
+        </div>
+    </section>
+
+    <!-- Tournaments Section -->
+    <section id="tournaments" class="tournaments">
+        <div class="container">
+            <h2>Available Tournaments</h2>
+            <div id="tournamentList" class="tournament-grid">
+                <!-- Tournaments will be populated here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="register" class="registration">
+        <div class="container">
+            <h2>Register for Tournament</h2>
+            <form id="registrationForm" class="registration-form">
+                <div class="form-group">
+                    <label for="playerName">Full Name *</label>
+                    <input type="text" id="playerName" required placeholder="Your full name">
+                </div>
+
+                <div class="form-group">
+                    <label for="gamerTag">Gamer Tag *</label>
+                    <input type="text" id="gamerTag" required placeholder="Your in-game name">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" required placeholder="your@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" required placeholder="Your phone number">
+                </div>
+
+                <div class="form-group">
+                    <label for="tournament">Select Tournament *</label>
+                    <select id="tournament" required>
+                        <option value="">-- Choose Tournament --</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="experience">Experience Level *</label>
+                    <select id="experience" required>
+                        <option value="">-- Select Level --</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                        <option value="pro">Professional</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-btn">Register & Proceed to Payment</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Payment Section -->
+    <section id="payment" class="payment">
+        <div class="container">
+            <h2>Payment Instructions</h2>
+            <div class="payment-methods">
+                <div class="payment-method">
+                    <h3>💳 Bank Transfer</h3>
+                    <p><strong>Bank Name:</strong> OPAY</p>
+                    <p><strong>Account Name:</strong> Akanbi Elijah Oluwasegun</p>
+                    <p><strong>Account Number:</strong> 7075639403</p>
+                    <p class="note">After transfer, send proof to our WhatsApp</p>
+                </div>
+
+                <div class="payment-method">
+                    <h3>📱 Contact Us</h3>
+                    <p><strong>WhatsApp:</strong> <a href="https://wa.me/2347018720752" target="_blank">+234 701 8720752</a></p>
+                    <p><strong>TikTok:</strong> <a href="https://tiktok.com/@big_damlex" target="_blank">@big_damlex</a></p>
+                    <p class="note">Send payment proof and registration screenshot</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <p>Have questions? Join our community on TikTok or WhatsApp</p>
+            <div class="contact-links">
+                <a href="https://wa.me/2347018720752" class="contact-btn whatsapp">💬 WhatsApp: +234 701 8720752</a>
+                <a href="https://tiktok.com/@big_damlex" class="contact-btn tiktok">🎵 TikTok: @big_damlex</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 EVIL KILLERS TOURNAMENTS. All rights reserved.</p>
+            <p>Fair Play • No Cheating • Real Prizes</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
